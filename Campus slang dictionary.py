@@ -40,7 +40,20 @@ def display_terms():
         print("\nHere are all the slang terms:")
         for term, meaning in sorted(slang_dictionary.items()):
             print(f"{term}: {meaning}")
+def edit_term():
+    term = input("Enter the term you want to edit: ").strip().lower()
 
+    if term in slang_dictionary:
+        print(f"Current meaning: {slang_dictionary[term]}")
+        new_meaning = input("Enter the new meaning: ").strip()
+
+        if new_meaning:
+            slang_dictionary[term] = new_meaning
+            print("Meaning updated successfully!")
+        else:
+            print("Meaning cannot be empty!")
+    else:
+        print("Term not found!")
 
 def delete_term():
     term = input("Enter the term you want to delete: ").strip().lower()
@@ -57,7 +70,9 @@ while True:
     print("1. Search for a term")
     print("2. Add a new term")
     print("3. Display all terms")
-    print("4. Quit")
+    print("4. Edit a term")
+    print("5. Delete a term")
+    print("6. Quit")
 
     choice = input("Choose an option: ").strip()
 
@@ -71,8 +86,14 @@ while True:
         display_terms()
 
     elif choice == "4":
+        edit_term()
+
+    elif choice == "5":
+        delete_term()
+
+    elif choice == "6":
         print("Thank you for using the Campus Slang Dictionary!")
         break
 
     else:
-        print("Invalid choice! Please select a number between 1 and 4.")
+        print("Invalid choice! Please select a number between 1 and 6.")
