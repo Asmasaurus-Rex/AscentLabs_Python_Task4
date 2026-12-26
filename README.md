@@ -1,1 +1,22 @@
 # AscentLabs_Python_Task4
+A digital slang dictionary
+
+A Python-based dictionary that helps users discover campus and hostel slang, understand their meanings, and build their own collection of slang terms.
+
+Features
+
+- Search Terms: Look up slang terms and their meanings.
+- Add Terms: Add new slang and custom definitions.
+- Display All Terms: View the complete dictionary in alphabetical order.
+- Input Handling: Prevents empty terms, empty meanings, and duplicate entries.
+
+How to Run
+
+1. Clone or download this repository.
+2. Open the project folder in your terminal.
+3. Run program.
+4. Choose an option from the menu.
+5. Search, add or display slang terms.
+
+
+
