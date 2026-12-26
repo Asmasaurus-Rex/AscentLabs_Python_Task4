@@ -1,0 +1,78 @@
+slang_dictionary = {
+    "crash": "To sleep or rest somewhere.",
+    "cooked": "Being in trouble or having no chance.",
+    "ghosting": "Suddenly stopping communication with someone.",
+    "scene": "A plan or situation.",
+    "proxy": "Having someone mark attendance for you.",
+    "lowkey": "Something you feel or think but don't express strongly.",
+    "no cap": "Something that is true, without exaggeration.",
+    "vibe": "The feeling or atmosphere of a person or place."
+}
+
+print("WELCOME TO THE CAMPUS SLANG DICTIONARY!")
+
+def search_term():
+    term = input("Enter the slang term you want to search for: ").strip().lower()
+
+    if term in slang_dictionary:
+        print(f"{term}: {slang_dictionary[term]}")
+    else:
+        print("Term not found in the dictionary!")
+
+def add_term():
+    term = input("Enter the new slang term: ").strip().lower()
+
+    if term in slang_dictionary:
+        print("This term already exists! Try editing it instead.")
+    else:
+        meaning = input("Enter its meaning: ").strip()
+
+        if meaning:
+            slang_dictionary[term] = meaning
+            print(f"{term} has been added to the dictionary!")
+        else:
+            print("Meaning cannot be empty!")
+
+def display_terms():
+    if len(slang_dictionary) == 0:
+        print("Your dictionary is empty!")
+    else:
+        print("\nHere are all the slang terms:")
+        for term, meaning in sorted(slang_dictionary.items()):
+            print(f"{term}: {meaning}")
+
+
+def delete_term():
+    term = input("Enter the term you want to delete: ").strip().lower()
+
+    if term in slang_dictionary:
+        del slang_dictionary[term]
+        print(f"{term} has been deleted!")
+    else:
+        print("Term not found!")
+
+
+while True:
+    print("\n------- MENU -------")
+    print("1. Search for a term")
+    print("2. Add a new term")
+    print("3. Display all terms")
+    print("4. Quit")
+
+    choice = input("Choose an option: ").strip()
+
+    if choice == "1":
+        search_term()
+
+    elif choice == "2":
+        add_term()
+
+    elif choice == "3":
+        display_terms()
+
+    elif choice == "4":
+        print("Thank you for using the Campus Slang Dictionary!")
+        break
+
+    else:
+        print("Invalid choice! Please select a number between 1 and 4.")
