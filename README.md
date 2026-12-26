@@ -8,6 +8,8 @@ Features
 - Search Terms: Look up slang terms and their meanings.
 - Add Terms: Add new slang and custom definitions.
 - Display All Terms: View the complete dictionary in alphabetical order.
+- Edit Terms: Update the meaning of an existing term.
+- Delete Terms: Remove terms from the dictionary.
 - Input Handling: Prevents empty terms, empty meanings, and duplicate entries.
 
 How to Run
@@ -16,7 +18,7 @@ How to Run
 2. Open the project folder in your terminal.
 3. Run program.
 4. Choose an option from the menu.
-5. Search, add or display slang terms.
+5. Search, add, edit, delete or display slang terms.
 
 
 
