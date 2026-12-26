@@ -20,5 +20,10 @@ How to Run
 4. Choose an option from the menu.
 5. Search, add, edit, delete or display slang terms.
 
+Sample Output
+
+<img width="594" height="470" alt="Screenshot 2026-12-26 at 4 59 04 PM" src="https://github.com/user-attachments/assets/5612fe1e-8d21-408e-a8a9-40a70997d3a4" />
+<img width="598" height="445" alt="Screenshot 2026-12-26 at 5 00 14 PM" src="https://github.com/user-attachments/assets/948f403f-842d-4952-8727-fb86a7ccbdce" />
+
 
 
