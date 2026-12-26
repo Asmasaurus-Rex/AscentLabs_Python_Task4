@@ -11,6 +11,21 @@ slang_dictionary = {
 
 print("WELCOME TO THE CAMPUS SLANG DICTIONARY!")
 
+try:
+    with open("slang_dictionary.json", "r") as file:
+        slang_dictionary = json.load(file)
+    print("Your saved dictionary has been loaded!")
+
+except FileNotFoundError:
+    print("No saved dictionary found. Starting with the default terms.")
+
+except (json.JSONDecodeError, ValueError):
+    print("The saved dictionary could not be read. Starting with default terms.")
+
+def save_dictionary():
+    with open("slang_dictionary.json", "w") as file:
+        json.dump(slang_dictionary, file, indent=4)
+
 def search_term():
     term = input("Enter the slang term you want to search for: ").strip().lower()
 
@@ -24,11 +39,14 @@ def add_term():
 
     if term in slang_dictionary:
         print("This term already exists! Try editing it instead.")
+    elif term == "":
+        print("Term cannot be empty!")
     else:
         meaning = input("Enter its meaning: ").strip()
 
         if meaning:
             slang_dictionary[term] = meaning
+            save_dictionary()
             print(f"{term} has been added to the dictionary!")
         else:
             print("Meaning cannot be empty!")
