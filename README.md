@@ -1,5 +1,4 @@
 # AscentLabs_Python_Task4
-A digital slang dictionary
 
 A Python-based dictionary that helps users discover campus and hostel slang, understand their meanings, and build their own collection of slang terms.
 
@@ -10,6 +9,7 @@ Features
 - Display All Terms: View the complete dictionary in alphabetical order.
 - Edit Terms: Update the meaning of an existing term.
 - Delete Terms: Remove terms from the dictionary.
+- Save New Terms: Automatically load and save dictionary entries using a JSON file.
 - Input Handling: Prevents empty terms, empty meanings, and duplicate entries.
 
 How to Run
