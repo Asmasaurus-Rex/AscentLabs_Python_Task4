@@ -1,3 +1,4 @@
+import json
 slang_dictionary = {
     "crash": "To sleep or rest somewhere.",
     "cooked": "Being in trouble or having no chance.",
